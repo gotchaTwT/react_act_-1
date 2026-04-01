@@ -1,13 +1,244 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>my-react-app</title>
-  </head>
-  <body>
-    <div id="app"></div>
-    <script type="module" src="/src/main.js"></script>
-  </body>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>React Layout Clone</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<style>
+  /* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap');
+
+:root {
+  --bg-dark: #130a33;
+  --bg-panel: #141414;
+  --bg-sidebar: #111111;
+  --accent: #4c75e6;
+  --accent-nav: #291d92;
+  --text: #e8e8e8;
+  --text-muted: #999999;
+  --border: #2a2a2a;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: 'Inter', sans-serif;
+  background: var(--bg-dark);
+  color: var(--text);
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+/* Header */
+.header {
+  text-align: center;
+  padding: 35px 20px;
+  background: #160a3a;
+}
+
+.header h1 {
+  font-size: 30px;
+  font-weight: 600;
+}
+
+.header p {
+  margin-top: 8px;
+  color: var(--text-muted);
+  font-size: 14px;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  background: var(--accent-nav);
+  padding: 12px;
+}
+
+.navbar a {
+  color: var(--text);
+  text-decoration: none;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.navbar a:hover {
+  color: #cfcfff;
+}
+
+/* Layout */
+.layout {
+  display: flex;
+  min-height: calc(100vh - 140px);
+}
+
+/* Sidebar */
+.sidebar {
+  width: 220px;
+  background: var(--bg-sidebar);
+  padding: 25px;
+  border-right: 1px solid var(--border);
+}
+
+.sidebar-title {
+  font-size: 12px;
+  letter-spacing: 1px;
+  margin-bottom: 15px;
+  color: #ccc;
+}
+
+.sidebar ul {
+  list-style: none;
+}
+
+.sidebar li {
+  margin: 12px 0;
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.sidebar li:hover {
+  color: white;
+}
+
+/* Content */
+.content {
+  flex: 1;
+  padding: 40px;
+}
+
+.content h2 {
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+
+.intro {
+  color: var(--text-muted);
+  max-width: 800px;
+  margin-bottom: 25px;
+}
+
+/* Features */
+.feature {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  background: var(--accent);
+  border-radius: 50%;
+  margin-top: 7px;
+}
+
+.feature h4 {
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+.feature p {
+  color: var(--text-muted);
+  font-size: 14px;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 15px;
+  background: #160a3a;
+  font-size: 13px;
+  color: var(--text-muted);
+}
+</style>
+  <!-- Header -->
+  <header class="header">
+    <h1>Johnree Mathew A. Go's React Web Layout</h1>
+    <p>This is my React Web Activity 1</p>
+  </header>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Services</a>
+    <a href="#">Contact</a>
+  </nav>
+
+  <!-- Main Layout -->
+  <div class="layout">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <p class="sidebar-title">SIDEBAR</p>
+      <ul>
+        <li>Dashboard</li>
+        <li>Projects</li>
+        <li>Support</li>
+      </ul>
+    </aside>
+
+    <!-- Content -->
+    <main class="content">
+      <h2>Welcome to Johnree Mathew A. Go's React Web</h2>
+
+      <p class="intro">
+        This is the layout for my React Activity UI interface. It features a straightforward layout
+        that includes a header, navigation menu, sidebar, primary content section, and footer.
+        The layout is neat and adaptable
+      </p>
+
+      <div class="feature">
+        <span class="dot"></span>
+        <div>
+          <h4>Simple Design</h4>
+          <p>
+            React’s virtual DOM does the heavy lifting so interactions feel instant,
+            even as the app grows in complexity.
+          </p>
+        </div>
+      </div>
+
+      <div class="feature">
+        <span class="dot"></span>
+        <div>
+          <h4>Speed by Default</h4>
+          <p>
+            React’s virtual DOM does the heavy lifting so interactions feel instant,
+            even as the app grows in complexity.
+          </p>
+        </div>
+      </div>
+
+      <div class="feature">
+        <span class="dot"></span>
+        <div>
+          <h4>Built to Last</h4>
+          <p>
+            React rewards curiosity — the more you learn it, the more intuitive it becomes.
+          </p>
+        </div>
+      </div>
+
+    </main>
+
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    © Johnree Mathew A. go's React Web Layout.
+  </footer>
+
+</body>
 </html>
